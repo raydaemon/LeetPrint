@@ -11,7 +11,7 @@ No build step, no dependencies, no permissions. One content script.
   problem URLs. `problems/*` also covers solution pages (`problems/<slug>/solutions/<id>/...`).
 - `content.js`:
   - `addButtons()` runs on load and on every DOM mutation (LeetCode is an SPA). It adds
-    the problem button (`#leetprint-btn`) next to `div.text-title-large`, and the solution
+    the problem button (`#leetprint-btn`) next to `.text-title-large`, and the solution
     button (`#leetprint-sol-btn`) after the solution title `div[class*="text-[22px]"]`
     when a solution body `div[class*="_markdown"]` exists.
   - `printProblem()` / `printSolution()` collect title, subtitle and content HTML, then call

@@ -50,7 +50,7 @@ function printHtml(title, subtitle, html) {
 }
 
 function printProblem() {
-  const title = document.querySelector('div.text-title-large')?.textContent ?? document.title;
+  const title = document.querySelector('.text-title-large')?.textContent ?? document.title;
   const difficulty = document.querySelector('div[class*="text-difficulty"]')?.textContent ?? '';
   const desc = document.querySelector('[data-track-load="description_content"]');
   if (!desc) return alert('LeetPrint: problem description not found.');
@@ -84,7 +84,7 @@ function makeButton(id, onclick) {
 
 function addButtons() {
   if (!document.getElementById(BTN_ID)) {
-    document.querySelector('div.text-title-large')?.parentElement.appendChild(makeButton(BTN_ID, printProblem));
+    document.querySelector('.text-title-large')?.parentElement.appendChild(makeButton(BTN_ID, printProblem));
   }
   if (!document.getElementById(SOL_BTN_ID) && solutionBody()) {
     document.querySelector('div[class*="text-[22px]"]')?.after(makeButton(SOL_BTN_ID, printSolution));
